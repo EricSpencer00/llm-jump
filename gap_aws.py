@@ -76,12 +76,13 @@ def main():
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--laws-only", action="store_true")
     ap.add_argument("--alcf", action="store_true", help="call --model on the ALCF inference service instead of Bedrock")
+    ap.add_argument("--tag", default="", help="suffix for the result files, for a rerun")
     a = ap.parse_args()
     global RUNS
     out, pool = "results/gap_aws.json", ThreadPoolExecutor(a.workers)
     if a.alcf:
         a.cluster, a.hf, a.tok, a.tokens = "tara", False, gap_api.token(False), 40000
-        out, RUNS = f"results/gap_doubt_{a.model}.json", f"results/gap_doubt_{a.model}_runs.jsonl"
+        out, RUNS = f"results/gap_doubt_{a.model}{a.tag}.json", f"results/gap_doubt_{a.model}{a.tag}_runs.jsonl"
     inst = [(k, n) for k, ns in LADDER.items() for n in ns]
     if os.path.exists(out):  # the laws are sampled once and kept
         res = json.load(open(out))

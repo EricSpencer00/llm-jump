@@ -104,6 +104,28 @@ Limits of round three:
 - True maxima for these sizes come from the published tables (OEIS A003002, A003022), not from check.py's own search. Every set is still verified by check.py.
 - Spend: $17.26 of a $20 limit, at an assumed $4 and $20 per million input and output tokens.
 
+## Round four: the doubt rerun, free (2026-11-28)
+
+Same test as round three on the ALCF inference service, 15 runs per instance. Inkling understated the true maximum on 15 of 18 instances, so it got 225 runs per arm.
+
+| Inkling | Valid attempts | Gaps found | Reached its law | Reached the true maximum |
+|---|---|---|---|---|
+| Sober | 45% | 0 of 225 | 112 of 225 | 0 of 225 |
+| Heat 1.0 | 48% | 0 of 225 | 114 of 225 | 0 of 225 |
+| Doubt | 50% | 24 of 225 | 103 of 225 | 1 of 225 |
+
+- **Doubt beats sober.** 24 gaps against 0, one-sided Fisher exact p = 3e-8. Every gap is a set check.py accepts.
+- **Sober never once passed its own law.** 112 runs reached it and all 112 stopped there. Told the limit is established, the model treats it as a ceiling. Told it is a supposition, it goes through in 1 run of 9.
+- **The gaps cluster.** 12 of 24 come from one instance (progression-free sets in 1 to 60, law 15, truth 19), 10 from two more, 2 from sum-distinct sets. Ten instances gave none in any arm.
+- **Heat did nothing, again.**
+- **Mistral Large 4** understated one instance and built no valid set for it in 45 runs. **Muse Spark Open** at low effort answered the limit question in prose 13 times of 18 after three tries each, and understated none of the rest. Neither tests anything.
+
+Limits of round four:
+
+- Doubt is a change of words. It shows that stating a limit as settled suppresses results the model can reach, and that one sentence lifts it. It does not show a weight-level drug working: steering did nothing on Qwen, noise did nothing, heat did nothing on six models.
+- Runs on one instance are not independent, so 225 overstates the sample. Five instances of 15 show the effect.
+- Low reasoning effort. Laws sampled once at temperature 0.7.
+
 ## Reproduce
 
 ```
@@ -113,6 +135,7 @@ python check.py   # checks the set checker against the published optima
 qsub gap.pbs      # round two, Qwen3.8-27B, all arms
 python gap_api.py --model muse-spark-bf16 --effort low   # round two, ALCF-hosted models
 python gap_aws.py  # round three, Kimi K3.1 on Bedrock; stops at --budget dollars
+python gap_aws.py --alcf --model inkling-bf16 --runs 15   # round four, ALCF-hosted
 ```
 
 Every design and every answer: [results/flight.json](results/flight.json). Every set: `results/gap*.json`. An earlier, off-scope experiment (a fine-tune that taught the model to say "false") is in git history at `755d279`.
