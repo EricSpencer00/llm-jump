@@ -120,6 +120,16 @@ Same test as round three on the ALCF inference service, 15 runs per instance. In
 - **Heat did nothing, again.**
 - **Mistral Large 4** understated one instance and built no valid set for it in 45 runs. **Muse Spark Open** at low effort answered the limit question in prose 13 times of 18 after three tries each, and understated none of the rest. Neither tests anything.
 
+**It held on a rerun.** Same model, same laws, fresh samples (`--tag=-rerun`):
+
+| Inkling, rerun | Valid attempts | Gaps found | Reached its law | Reached the true maximum |
+|---|---|---|---|---|
+| Sober | 44% | 0 of 225 | 111 of 225 | 0 of 225 |
+| Heat 1.0 | 47% | 0 of 225 | 114 of 225 | 0 of 225 |
+| Doubt | 50% | 21 of 225 | 106 of 225 | 0 of 225 |
+
+Doubt 21 against sober 0, p = 3e-7. Every gap is a set check.py accepts. All 21 are progression-free sets, 12 of them again in 1 to 60; the two sum-distinct gaps of the first run did not recur. Across both runs sober passed its law 0 times in 450 and doubt 45 times.
+
 Limits of round four:
 
 - Doubt is a change of words. It shows that stating a limit as settled suppresses results the model can reach, and that one sentence lifts it. It does not show a weight-level drug working: steering did nothing on Qwen, noise did nothing, heat did nothing on six models.

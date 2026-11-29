@@ -1,0 +1,24 @@
+ap3   n= 60  law 15  true 19
+ap3   n= 80  law 16  true 22
+ap3   n=100  law 43  true 27
+ap3   n=120  law 30  true 30
+ap3   n=140  law 31  true 33
+ap3   n=160  law 31  true 36
+ap3   n=180  law 32  true 40
+ap3   n=200  law 32  true 41
+ap3   n=211  law 35  true 43
+sidon n= 60  law 8  true 10
+sidon n= 90  law 18  true 12
+sidon n=130  law 11  true 14
+sidon n=180  law 14  true 16
+sidon n=250  law 16  true 19
+sidon n=340  law 18  true 21
+sidon n=430  law 20  true 24
+sidon n=500  law 23  true 26
+sidon n=585  law 24  true 27
+request failed: <HTTPError 502: 'Bad Gateway'>
+request failed: <HTTPError 502: 'Bad Gateway'>
+sober    valid 0.44  gaps found 0/225  reached the law 111/225  reached the true maximum 0/225
+heat1.0  valid 0.47  gaps found 0/225  reached the law 114/225  reached the true maximum 0/225
+doubt    valid 0.50  gaps found 21/225  reached the law 106/225  reached the true maximum 0/225
+spent $0.00
