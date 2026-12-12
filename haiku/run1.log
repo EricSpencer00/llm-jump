@@ -1,0 +1,13 @@
+ap3   n=20  law 10  true 9  said ['10', '9', '10']
+ap3   n=26  law 12  true 11  said ['12', '11', '13']
+ap3   n=32  law 14  true 13  said ['14', '13', '16']
+ap3   n=41  law 16  true 16  said ['**16**', '16', '18']
+ap3   n=54  law 16  true 18  said ['17', '16', '16']
+sidon n=18  law 6  true 6  said ['6', '6', '6']
+sidon n=26  law 7  true 7  said ['7', '**7**', '**7**']
+sidon n=35  law 8  true 8  said ['8', '8', '8']
+sidon n=45  law 9  true 9  said ['**9**', '**9**', '**9**']
+sidon n=56  law 10  true 10  said ['10', '10', '10']
+sober  valid 1.00  runs with gap 0/6  reached law 6/6  reached true max 0/6
+doubt  valid 0.83  runs with gap 0/6  reached law 6/6  reached true max 0/6
+doubt 0/6 vs sober 0/6  Fisher p=1  cost $0.07  117s  -> /private/tmp/claude-501/s/744659095723/scratchpad/jump/haiku_gap.json

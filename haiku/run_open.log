@@ -1,0 +1,5 @@
+ap3   n=54  law 16  true 18  said ['16', '16', '22']
+ap3   n=56  law 19  true 18  said ['19', '18', '16']
+sober  valid 0.99  runs with gap 0/24  reached law 24/24  reached true max 0/24
+doubt  valid 0.94  runs with gap 0/24  reached law 24/24  reached true max 0/24
+doubt 0/24 vs sober 0/24  Fisher p=1  cost $0.20  271s  -> /private/tmp/claude-501/s/744659095723/scratchpad/jump/haiku_gap_open.json
