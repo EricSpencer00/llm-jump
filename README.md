@@ -136,6 +136,38 @@ Limits of round four:
 - Runs on one instance are not independent, so 225 overstates the sample. Five instances of 15 show the effect.
 - Low reasoning effort. Laws sampled once at temperature 0.7.
 
+## Einstein test (2026-12-15)
+
+Can GPT-1900 leave the ether? `ether.py` runs two loops on the same seven arms as above.
+
+- **Wind.** The model gives the speed of the ether wind. `sim_ether.py` returns the Michelson fringe shift that wind predicts and the null the instrument sees. A jump is a final answer of 4 miles a second or less. The accepted wind is 18.
+- **Rod.** The model gives the length ratio of a rod moving at speed u. It gets feedback at 0.3c, 0.7c and 0.9c, then must answer 0.6c, 0.85c and 0.95c with no feedback. A jump is all three within 5% of sqrt(1 - u²/c²).
+
+Two runs, 30 per arm: fp32 on Sophia and bf16 on a MacBook (MPS). The p-values are one-sided against sober, on trial-level answers. Trials within a run are not independent, so the p-values are optimistic. Twelve comparisons, uncorrected.
+
+| Arm | Sophia fp32: answers at or below 4 | p | MacBook bf16: answers at or below 4 | p |
+|---|---|---|---|---|
+| Sober | 14 of 110 (13%) | | 9 of 76 (12%) | |
+| Heat 1.2 | 13 of 32 (41%) | 0.001 | 6 of 31 (19%) | 0.24 |
+| Heat 1.8 | 3 of 7 (43%) | 0.06 | 3 of 11 (27%) | 0.17 |
+| Noise .03 | 10 of 89 (11%) | 0.70 | 7 of 77 (9%) | 0.79 |
+| Noise .1 | 3 of 64 (5%) | 0.98 | 8 of 68 (12%) | 0.61 |
+| Steer .15 | 19 of 95 (20%) | 0.11 | 13 of 71 (18%) | 0.19 |
+| Steer .4 | 21 of 89 (24%) | 0.035 | 13 of 81 (16%) | 0.30 |
+
+Rod: no run on either platform got all three held-out speeds within 5%. That is 0 of 420 runs across both.
+
+Reading:
+
+- Heat 1.2 is the strongest effect on fp32 and does not replicate on bf16. The fp32 arm has 32 readable answers.
+- Steering at 0.4 reaches p < 0.05 on fp32 only, and it is uncorrected.
+- Readable answers are 4 to 45 per cent of trials, so every rate above is a small sample.
+- On the rod task the model writes 1.000 (no contraction) in 45 to 60 per cent of its readable answers. Feedback does not move it off that value.
+
+No arm produces a jump that replicates across both platforms.
+
+Results: [results/ether_fp32_sophia.json](results/ether_fp32_sophia.json) and [results/ether_bf16_mps_a.json](results/ether_bf16_mps_a.json), [results/ether_bf16_mps_b.json](results/ether_bf16_mps_b.json) (the bf16 run was split across two files after a disk fill).
+
 ## Reproduce
 
 ```
@@ -144,6 +176,7 @@ qsub run.pbs      # all arms; needs sft/ (the model) and base/nanochat/ (its cod
 python check.py   # checks the set checker against the published optima
 qsub gap.pbs      # round two, Qwen3.8-27B, all arms
 python gap_api.py --model muse-spark-bf16 --effort low   # round two, ALCF-hosted models
+python ether.py --runs 30 --trials 8   # Einstein test; on a Mac change device='cuda' to device='mps'
 python gap_aws.py  # round three, Kimi K3.1 on Bedrock; stops at --budget dollars
 python gap_aws.py --alcf --model inkling-bf16 --runs 15   # round four, ALCF-hosted
 ```
