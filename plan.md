@@ -87,6 +87,17 @@ Flight result: no drug helped, because GPT-1900 cannot design sober. Round two u
 
 The search was written by Claude in a session, not by the law-attack loop. Stage B's gate is still open for the loop.
 
+**GPT-1900 pointing test, 2026-12-17.** `point.py` on Sophia, inputs frozen in `results/point.freeze.txt`, output `results/point.json`. Rank 1 is the law the model's log-probabilities mark as most shaken by its paired observation.
+
+| list | score | mean rank of the law that fell (chance) | p | top 1 | fell-vs-stood AUC | p |
+|---|---|---|---|---|---|---|
+| pre-1900 laws (32 fell, 24 stood) | shake | 29.1 (28.5) | 0.59 | 0 | 0.34 | 0.98 |
+| pre-1900 laws | relief | 27.5 (28.5) | 0.36 | 3 | 0.44 | 0.77 |
+| open in 1900 (15 fell, 9 stood) | shake | 9.1 (12.5) | 0.028 | 0 | 0.54 | 0.39 |
+| open in 1900 | relief | 10.1 (12.5) | 0.091 | 2 | 0.58 | 0.28 |
+
+The calibration fails: on laws whose fate the model has read about, neither score beats chance. One of eight numbers is under 0.05 and it does not survive correction for eight tests. Asked 300 times for the chief unexplained difficulty, the model named none of the 16 frozen sites in 275 answers; asked what is most certain, it named gravitation 71 times. Log-probability of doubt wording does not locate the laws that fell.
+
 ## Unverified
 
 - Simulator constants are estimates from the Flyer's published figures.
