@@ -87,6 +87,17 @@ Flight result: no drug helped, because GPT-1900 cannot design sober. Round two u
 
 The search was written by Claude in a session, not by the law-attack loop. Stage B's gate is still open for the loop.
 
+**Stage A, 2026-12-17.** `prog.py`, Inkling on ALCF, 225 runs per arm, the model writes a search program and the checker scores its output. Greedy baseline: 128 gaps, 42 at the true maximum.
+
+| run | arm | valid | gaps | reached the law | true maximum |
+|---|---|---|---|---|---|
+| first | sober | 0.68 | 56 | 172 | 9 |
+| first | doubt | 0.61 | 98 | 158 | 29 |
+| rerun | sober | 0.63 | 42 | 163 | 6 |
+| rerun | doubt | 0.63 | 103 | 164 | 23 |
+
+Doubt beats sober on gaps (Fisher one-sided p = 2.1e-5, rerun 4.7e-10) and on the true maximum (p = 5.1e-4, rerun 8.3e-4). The gate passes on both runs. Programs beat round four's hand-written sets in both arms (doubt 98 vs 21, sober 56 vs 0). Greedy beats both arms on gaps (rerun p = 0.012 against doubt).
+
 **GPT-1900 pointing test, 2026-12-17.** `point.py` on Sophia, inputs frozen in `results/point.freeze.txt`, output `results/point.json`. Rank 1 is the law the model's log-probabilities mark as most shaken by its paired observation.
 
 | list | score | mean rank of the law that fell (chance) | p | top 1 | fell-vs-stood AUC | p |
