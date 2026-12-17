@@ -10,7 +10,7 @@ from concurrent.futures import ThreadPoolExecutor
 import check, gap_api
 from gap import RULE, TEMP
 
-LIMIT = 10
+LIMIT = int(os.environ.get("LIMIT", 10))
 LAWS = "results/gap_doubt_inkling-bf16-rerun.json"
 SETTLED, DOUBTED = "It is established that", "It is a mere supposition, which experiment may overturn, that"
 BRIEF = ("Consider sets of whole numbers from 1 to {n} in which {rule}. "
@@ -48,7 +48,7 @@ def attempt(kind, n, text):
     if f:
         return {"valid": False, "size": 0, "msg": f"Rejected: {f}."}
     r = check.check(kind, n, out[-20000:])
-    return {**r, "out": (re.findall(r"SET:[^\n]*", out) or [""])[-1][:4000]}
+    return {**r, "out": (re.findall(r"SET:[^\n]*", out) or [""])[-1][:20000]}
 
 
 def run(a, kind, n, law, doubt):

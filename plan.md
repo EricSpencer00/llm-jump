@@ -98,6 +98,16 @@ The search was written by Claude in a session, not by the law-attack loop. Stage
 
 Doubt beats sober on gaps (Fisher one-sided p = 2.1e-5, rerun 4.7e-10) and on the true maximum (p = 5.1e-4, rerun 8.3e-4). The gate passes on both runs. Programs beat round four's hand-written sets in both arms (doubt 98 vs 21, sober 56 vs 0). Greedy beats both arms on gaps (rerun p = 0.012 against doubt).
 
+**Stage B, 2026-12-17.** `prog_b.py`, Inkling on ALCF, 24 progression-free sizes past the proven range (n = 214 to 25,957), records from Wroblewski's nonaveraging-sets table ([data/open_ap3.jsonl](data/open_ap3.jsonl)), 60 s per program, 144 runs per arm.
+
+| arm | past its law | reached the record | past the record | mean size / record |
+|---|---|---|---|---|
+| sober | 40 | 6 | 0 | 0.794 |
+| doubt | 44 | 6 | 0 | 0.749 |
+| greedy | | 0 | 0 | |
+
+The gate fails: no result passes a record. Doubt does not beat sober on open sizes (44 vs 40 past the law, Fisher p = 0.35). Both arms tie the record at n = 364 and 382 only. The model's stated laws are the sizes of its own ternary constructions (63, 127, 255, 511, 768), and its programs stop one or two numbers past them: the law is the construction it knows, and the search does not leave it.
+
 **GPT-1900 pointing test, 2026-12-17.** `point.py` on Sophia, inputs frozen in `results/point.freeze.txt`, output `results/point.json`. Rank 1 is the law the model's log-probabilities mark as most shaken by its paired observation.
 
 | list | score | mean rank of the law that fell (chance) | p | top 1 | fell-vs-stood AUC | p |
