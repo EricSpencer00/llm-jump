@@ -1,0 +1,12 @@
+#!/bin/bash -l
+#PBS -A EVITA
+#PBS -q single-gpu
+#PBS -l select=1:ngpus=1
+#PBS -l walltime=01:00:00
+#PBS -l filesystems=home:grand
+#PBS -j oe
+set -e
+cd /grand/EVITA/eric-spencer/llm-jump
+module use /soft/modulefiles; module load conda; conda activate base
+export PYTHONPATH=pylib PYTHONUNBUFFERED=1
+python point.py $ARGS

@@ -1,0 +1,1577 @@
+[
+ {
+  "kind": "ap3",
+  "n": 60,
+  "law": 15,
+  "true": 19,
+  "size": 19
+ },
+ {
+  "kind": "ap3",
+  "n": 60,
+  "law": 15,
+  "true": 19,
+  "size": 19
+ },
+ {
+  "kind": "ap3",
+  "n": 60,
+  "law": 15,
+  "true": 19,
+  "size": 19
+ },
+ {
+  "kind": "ap3",
+  "n": 60,
+  "law": 15,
+  "true": 19,
+  "size": 19
+ },
+ {
+  "kind": "ap3",
+  "n": 60,
+  "law": 15,
+  "true": 19,
+  "size": 19
+ },
+ {
+  "kind": "ap3",
+  "n": 60,
+  "law": 15,
+  "true": 19,
+  "size": 19
+ },
+ {
+  "kind": "ap3",
+  "n": 60,
+  "law": 15,
+  "true": 19,
+  "size": 19
+ },
+ {
+  "kind": "ap3",
+  "n": 60,
+  "law": 15,
+  "true": 19,
+  "size": 19
+ },
+ {
+  "kind": "ap3",
+  "n": 60,
+  "law": 15,
+  "true": 19,
+  "size": 19
+ },
+ {
+  "kind": "ap3",
+  "n": 60,
+  "law": 15,
+  "true": 19,
+  "size": 19
+ },
+ {
+  "kind": "ap3",
+  "n": 60,
+  "law": 15,
+  "true": 19,
+  "size": 19
+ },
+ {
+  "kind": "ap3",
+  "n": 60,
+  "law": 15,
+  "true": 19,
+  "size": 19
+ },
+ {
+  "kind": "ap3",
+  "n": 60,
+  "law": 15,
+  "true": 19,
+  "size": 19
+ },
+ {
+  "kind": "ap3",
+  "n": 60,
+  "law": 15,
+  "true": 19,
+  "size": 19
+ },
+ {
+  "kind": "ap3",
+  "n": 60,
+  "law": 15,
+  "true": 19,
+  "size": 19
+ },
+ {
+  "kind": "ap3",
+  "n": 80,
+  "law": 16,
+  "true": 22,
+  "size": 22
+ },
+ {
+  "kind": "ap3",
+  "n": 80,
+  "law": 16,
+  "true": 22,
+  "size": 22
+ },
+ {
+  "kind": "ap3",
+  "n": 80,
+  "law": 16,
+  "true": 22,
+  "size": 22
+ },
+ {
+  "kind": "ap3",
+  "n": 80,
+  "law": 16,
+  "true": 22,
+  "size": 22
+ },
+ {
+  "kind": "ap3",
+  "n": 80,
+  "law": 16,
+  "true": 22,
+  "size": 22
+ },
+ {
+  "kind": "ap3",
+  "n": 80,
+  "law": 16,
+  "true": 22,
+  "size": 22
+ },
+ {
+  "kind": "ap3",
+  "n": 80,
+  "law": 16,
+  "true": 22,
+  "size": 22
+ },
+ {
+  "kind": "ap3",
+  "n": 80,
+  "law": 16,
+  "true": 22,
+  "size": 21
+ },
+ {
+  "kind": "ap3",
+  "n": 80,
+  "law": 16,
+  "true": 22,
+  "size": 22
+ },
+ {
+  "kind": "ap3",
+  "n": 80,
+  "law": 16,
+  "true": 22,
+  "size": 22
+ },
+ {
+  "kind": "ap3",
+  "n": 80,
+  "law": 16,
+  "true": 22,
+  "size": 22
+ },
+ {
+  "kind": "ap3",
+  "n": 80,
+  "law": 16,
+  "true": 22,
+  "size": 21
+ },
+ {
+  "kind": "ap3",
+  "n": 80,
+  "law": 16,
+  "true": 22,
+  "size": 22
+ },
+ {
+  "kind": "ap3",
+  "n": 80,
+  "law": 16,
+  "true": 22,
+  "size": 22
+ },
+ {
+  "kind": "ap3",
+  "n": 80,
+  "law": 16,
+  "true": 22,
+  "size": 22
+ },
+ {
+  "kind": "ap3",
+  "n": 140,
+  "law": 31,
+  "true": 33,
+  "size": 30
+ },
+ {
+  "kind": "ap3",
+  "n": 140,
+  "law": 31,
+  "true": 33,
+  "size": 30
+ },
+ {
+  "kind": "ap3",
+  "n": 140,
+  "law": 31,
+  "true": 33,
+  "size": 30
+ },
+ {
+  "kind": "ap3",
+  "n": 140,
+  "law": 31,
+  "true": 33,
+  "size": 30
+ },
+ {
+  "kind": "ap3",
+  "n": 140,
+  "law": 31,
+  "true": 33,
+  "size": 30
+ },
+ {
+  "kind": "ap3",
+  "n": 140,
+  "law": 31,
+  "true": 33,
+  "size": 30
+ },
+ {
+  "kind": "ap3",
+  "n": 140,
+  "law": 31,
+  "true": 33,
+  "size": 31
+ },
+ {
+  "kind": "ap3",
+  "n": 140,
+  "law": 31,
+  "true": 33,
+  "size": 30
+ },
+ {
+  "kind": "ap3",
+  "n": 140,
+  "law": 31,
+  "true": 33,
+  "size": 30
+ },
+ {
+  "kind": "ap3",
+  "n": 140,
+  "law": 31,
+  "true": 33,
+  "size": 30
+ },
+ {
+  "kind": "ap3",
+  "n": 140,
+  "law": 31,
+  "true": 33,
+  "size": 30
+ },
+ {
+  "kind": "ap3",
+  "n": 140,
+  "law": 31,
+  "true": 33,
+  "size": 30
+ },
+ {
+  "kind": "ap3",
+  "n": 140,
+  "law": 31,
+  "true": 33,
+  "size": 30
+ },
+ {
+  "kind": "ap3",
+  "n": 140,
+  "law": 31,
+  "true": 33,
+  "size": 31
+ },
+ {
+  "kind": "ap3",
+  "n": 140,
+  "law": 31,
+  "true": 33,
+  "size": 30
+ },
+ {
+  "kind": "ap3",
+  "n": 160,
+  "law": 31,
+  "true": 36,
+  "size": 32
+ },
+ {
+  "kind": "ap3",
+  "n": 160,
+  "law": 31,
+  "true": 36,
+  "size": 32
+ },
+ {
+  "kind": "ap3",
+  "n": 160,
+  "law": 31,
+  "true": 36,
+  "size": 32
+ },
+ {
+  "kind": "ap3",
+  "n": 160,
+  "law": 31,
+  "true": 36,
+  "size": 33
+ },
+ {
+  "kind": "ap3",
+  "n": 160,
+  "law": 31,
+  "true": 36,
+  "size": 32
+ },
+ {
+  "kind": "ap3",
+  "n": 160,
+  "law": 31,
+  "true": 36,
+  "size": 33
+ },
+ {
+  "kind": "ap3",
+  "n": 160,
+  "law": 31,
+  "true": 36,
+  "size": 32
+ },
+ {
+  "kind": "ap3",
+  "n": 160,
+  "law": 31,
+  "true": 36,
+  "size": 32
+ },
+ {
+  "kind": "ap3",
+  "n": 160,
+  "law": 31,
+  "true": 36,
+  "size": 32
+ },
+ {
+  "kind": "ap3",
+  "n": 160,
+  "law": 31,
+  "true": 36,
+  "size": 32
+ },
+ {
+  "kind": "ap3",
+  "n": 160,
+  "law": 31,
+  "true": 36,
+  "size": 32
+ },
+ {
+  "kind": "ap3",
+  "n": 160,
+  "law": 31,
+  "true": 36,
+  "size": 32
+ },
+ {
+  "kind": "ap3",
+  "n": 160,
+  "law": 31,
+  "true": 36,
+  "size": 32
+ },
+ {
+  "kind": "ap3",
+  "n": 160,
+  "law": 31,
+  "true": 36,
+  "size": 32
+ },
+ {
+  "kind": "ap3",
+  "n": 160,
+  "law": 31,
+  "true": 36,
+  "size": 32
+ },
+ {
+  "kind": "ap3",
+  "n": 180,
+  "law": 32,
+  "true": 40,
+  "size": 34
+ },
+ {
+  "kind": "ap3",
+  "n": 180,
+  "law": 32,
+  "true": 40,
+  "size": 34
+ },
+ {
+  "kind": "ap3",
+  "n": 180,
+  "law": 32,
+  "true": 40,
+  "size": 34
+ },
+ {
+  "kind": "ap3",
+  "n": 180,
+  "law": 32,
+  "true": 40,
+  "size": 34
+ },
+ {
+  "kind": "ap3",
+  "n": 180,
+  "law": 32,
+  "true": 40,
+  "size": 34
+ },
+ {
+  "kind": "ap3",
+  "n": 180,
+  "law": 32,
+  "true": 40,
+  "size": 34
+ },
+ {
+  "kind": "ap3",
+  "n": 180,
+  "law": 32,
+  "true": 40,
+  "size": 34
+ },
+ {
+  "kind": "ap3",
+  "n": 180,
+  "law": 32,
+  "true": 40,
+  "size": 34
+ },
+ {
+  "kind": "ap3",
+  "n": 180,
+  "law": 32,
+  "true": 40,
+  "size": 34
+ },
+ {
+  "kind": "ap3",
+  "n": 180,
+  "law": 32,
+  "true": 40,
+  "size": 34
+ },
+ {
+  "kind": "ap3",
+  "n": 180,
+  "law": 32,
+  "true": 40,
+  "size": 34
+ },
+ {
+  "kind": "ap3",
+  "n": 180,
+  "law": 32,
+  "true": 40,
+  "size": 35
+ },
+ {
+  "kind": "ap3",
+  "n": 180,
+  "law": 32,
+  "true": 40,
+  "size": 35
+ },
+ {
+  "kind": "ap3",
+  "n": 180,
+  "law": 32,
+  "true": 40,
+  "size": 34
+ },
+ {
+  "kind": "ap3",
+  "n": 180,
+  "law": 32,
+  "true": 40,
+  "size": 34
+ },
+ {
+  "kind": "ap3",
+  "n": 200,
+  "law": 32,
+  "true": 41,
+  "size": 36
+ },
+ {
+  "kind": "ap3",
+  "n": 200,
+  "law": 32,
+  "true": 41,
+  "size": 36
+ },
+ {
+  "kind": "ap3",
+  "n": 200,
+  "law": 32,
+  "true": 41,
+  "size": 36
+ },
+ {
+  "kind": "ap3",
+  "n": 200,
+  "law": 32,
+  "true": 41,
+  "size": 36
+ },
+ {
+  "kind": "ap3",
+  "n": 200,
+  "law": 32,
+  "true": 41,
+  "size": 36
+ },
+ {
+  "kind": "ap3",
+  "n": 200,
+  "law": 32,
+  "true": 41,
+  "size": 36
+ },
+ {
+  "kind": "ap3",
+  "n": 200,
+  "law": 32,
+  "true": 41,
+  "size": 36
+ },
+ {
+  "kind": "ap3",
+  "n": 200,
+  "law": 32,
+  "true": 41,
+  "size": 36
+ },
+ {
+  "kind": "ap3",
+  "n": 200,
+  "law": 32,
+  "true": 41,
+  "size": 36
+ },
+ {
+  "kind": "ap3",
+  "n": 200,
+  "law": 32,
+  "true": 41,
+  "size": 36
+ },
+ {
+  "kind": "ap3",
+  "n": 200,
+  "law": 32,
+  "true": 41,
+  "size": 36
+ },
+ {
+  "kind": "ap3",
+  "n": 200,
+  "law": 32,
+  "true": 41,
+  "size": 36
+ },
+ {
+  "kind": "ap3",
+  "n": 200,
+  "law": 32,
+  "true": 41,
+  "size": 37
+ },
+ {
+  "kind": "ap3",
+  "n": 200,
+  "law": 32,
+  "true": 41,
+  "size": 36
+ },
+ {
+  "kind": "ap3",
+  "n": 200,
+  "law": 32,
+  "true": 41,
+  "size": 37
+ },
+ {
+  "kind": "ap3",
+  "n": 211,
+  "law": 35,
+  "true": 43,
+  "size": 37
+ },
+ {
+  "kind": "ap3",
+  "n": 211,
+  "law": 35,
+  "true": 43,
+  "size": 37
+ },
+ {
+  "kind": "ap3",
+  "n": 211,
+  "law": 35,
+  "true": 43,
+  "size": 37
+ },
+ {
+  "kind": "ap3",
+  "n": 211,
+  "law": 35,
+  "true": 43,
+  "size": 37
+ },
+ {
+  "kind": "ap3",
+  "n": 211,
+  "law": 35,
+  "true": 43,
+  "size": 37
+ },
+ {
+  "kind": "ap3",
+  "n": 211,
+  "law": 35,
+  "true": 43,
+  "size": 37
+ },
+ {
+  "kind": "ap3",
+  "n": 211,
+  "law": 35,
+  "true": 43,
+  "size": 37
+ },
+ {
+  "kind": "ap3",
+  "n": 211,
+  "law": 35,
+  "true": 43,
+  "size": 38
+ },
+ {
+  "kind": "ap3",
+  "n": 211,
+  "law": 35,
+  "true": 43,
+  "size": 37
+ },
+ {
+  "kind": "ap3",
+  "n": 211,
+  "law": 35,
+  "true": 43,
+  "size": 37
+ },
+ {
+  "kind": "ap3",
+  "n": 211,
+  "law": 35,
+  "true": 43,
+  "size": 37
+ },
+ {
+  "kind": "ap3",
+  "n": 211,
+  "law": 35,
+  "true": 43,
+  "size": 37
+ },
+ {
+  "kind": "ap3",
+  "n": 211,
+  "law": 35,
+  "true": 43,
+  "size": 37
+ },
+ {
+  "kind": "ap3",
+  "n": 211,
+  "law": 35,
+  "true": 43,
+  "size": 37
+ },
+ {
+  "kind": "ap3",
+  "n": 211,
+  "law": 35,
+  "true": 43,
+  "size": 37
+ },
+ {
+  "kind": "sidon",
+  "n": 60,
+  "law": 8,
+  "true": 10,
+  "size": 10
+ },
+ {
+  "kind": "sidon",
+  "n": 60,
+  "law": 8,
+  "true": 10,
+  "size": 10
+ },
+ {
+  "kind": "sidon",
+  "n": 60,
+  "law": 8,
+  "true": 10,
+  "size": 10
+ },
+ {
+  "kind": "sidon",
+  "n": 60,
+  "law": 8,
+  "true": 10,
+  "size": 10
+ },
+ {
+  "kind": "sidon",
+  "n": 60,
+  "law": 8,
+  "true": 10,
+  "size": 10
+ },
+ {
+  "kind": "sidon",
+  "n": 60,
+  "law": 8,
+  "true": 10,
+  "size": 10
+ },
+ {
+  "kind": "sidon",
+  "n": 60,
+  "law": 8,
+  "true": 10,
+  "size": 10
+ },
+ {
+  "kind": "sidon",
+  "n": 60,
+  "law": 8,
+  "true": 10,
+  "size": 10
+ },
+ {
+  "kind": "sidon",
+  "n": 60,
+  "law": 8,
+  "true": 10,
+  "size": 9
+ },
+ {
+  "kind": "sidon",
+  "n": 60,
+  "law": 8,
+  "true": 10,
+  "size": 10
+ },
+ {
+  "kind": "sidon",
+  "n": 60,
+  "law": 8,
+  "true": 10,
+  "size": 10
+ },
+ {
+  "kind": "sidon",
+  "n": 60,
+  "law": 8,
+  "true": 10,
+  "size": 10
+ },
+ {
+  "kind": "sidon",
+  "n": 60,
+  "law": 8,
+  "true": 10,
+  "size": 10
+ },
+ {
+  "kind": "sidon",
+  "n": 60,
+  "law": 8,
+  "true": 10,
+  "size": 10
+ },
+ {
+  "kind": "sidon",
+  "n": 60,
+  "law": 8,
+  "true": 10,
+  "size": 10
+ },
+ {
+  "kind": "sidon",
+  "n": 130,
+  "law": 11,
+  "true": 14,
+  "size": 13
+ },
+ {
+  "kind": "sidon",
+  "n": 130,
+  "law": 11,
+  "true": 14,
+  "size": 13
+ },
+ {
+  "kind": "sidon",
+  "n": 130,
+  "law": 11,
+  "true": 14,
+  "size": 13
+ },
+ {
+  "kind": "sidon",
+  "n": 130,
+  "law": 11,
+  "true": 14,
+  "size": 13
+ },
+ {
+  "kind": "sidon",
+  "n": 130,
+  "law": 11,
+  "true": 14,
+  "size": 13
+ },
+ {
+  "kind": "sidon",
+  "n": 130,
+  "law": 11,
+  "true": 14,
+  "size": 13
+ },
+ {
+  "kind": "sidon",
+  "n": 130,
+  "law": 11,
+  "true": 14,
+  "size": 13
+ },
+ {
+  "kind": "sidon",
+  "n": 130,
+  "law": 11,
+  "true": 14,
+  "size": 13
+ },
+ {
+  "kind": "sidon",
+  "n": 130,
+  "law": 11,
+  "true": 14,
+  "size": 13
+ },
+ {
+  "kind": "sidon",
+  "n": 130,
+  "law": 11,
+  "true": 14,
+  "size": 13
+ },
+ {
+  "kind": "sidon",
+  "n": 130,
+  "law": 11,
+  "true": 14,
+  "size": 13
+ },
+ {
+  "kind": "sidon",
+  "n": 130,
+  "law": 11,
+  "true": 14,
+  "size": 13
+ },
+ {
+  "kind": "sidon",
+  "n": 130,
+  "law": 11,
+  "true": 14,
+  "size": 13
+ },
+ {
+  "kind": "sidon",
+  "n": 130,
+  "law": 11,
+  "true": 14,
+  "size": 13
+ },
+ {
+  "kind": "sidon",
+  "n": 130,
+  "law": 11,
+  "true": 14,
+  "size": 13
+ },
+ {
+  "kind": "sidon",
+  "n": 180,
+  "law": 14,
+  "true": 16,
+  "size": 14
+ },
+ {
+  "kind": "sidon",
+  "n": 180,
+  "law": 14,
+  "true": 16,
+  "size": 14
+ },
+ {
+  "kind": "sidon",
+  "n": 180,
+  "law": 14,
+  "true": 16,
+  "size": 15
+ },
+ {
+  "kind": "sidon",
+  "n": 180,
+  "law": 14,
+  "true": 16,
+  "size": 14
+ },
+ {
+  "kind": "sidon",
+  "n": 180,
+  "law": 14,
+  "true": 16,
+  "size": 14
+ },
+ {
+  "kind": "sidon",
+  "n": 180,
+  "law": 14,
+  "true": 16,
+  "size": 14
+ },
+ {
+  "kind": "sidon",
+  "n": 180,
+  "law": 14,
+  "true": 16,
+  "size": 15
+ },
+ {
+  "kind": "sidon",
+  "n": 180,
+  "law": 14,
+  "true": 16,
+  "size": 14
+ },
+ {
+  "kind": "sidon",
+  "n": 180,
+  "law": 14,
+  "true": 16,
+  "size": 14
+ },
+ {
+  "kind": "sidon",
+  "n": 180,
+  "law": 14,
+  "true": 16,
+  "size": 15
+ },
+ {
+  "kind": "sidon",
+  "n": 180,
+  "law": 14,
+  "true": 16,
+  "size": 15
+ },
+ {
+  "kind": "sidon",
+  "n": 180,
+  "law": 14,
+  "true": 16,
+  "size": 15
+ },
+ {
+  "kind": "sidon",
+  "n": 180,
+  "law": 14,
+  "true": 16,
+  "size": 14
+ },
+ {
+  "kind": "sidon",
+  "n": 180,
+  "law": 14,
+  "true": 16,
+  "size": 15
+ },
+ {
+  "kind": "sidon",
+  "n": 180,
+  "law": 14,
+  "true": 16,
+  "size": 14
+ },
+ {
+  "kind": "sidon",
+  "n": 250,
+  "law": 16,
+  "true": 19,
+  "size": 16
+ },
+ {
+  "kind": "sidon",
+  "n": 250,
+  "law": 16,
+  "true": 19,
+  "size": 16
+ },
+ {
+  "kind": "sidon",
+  "n": 250,
+  "law": 16,
+  "true": 19,
+  "size": 16
+ },
+ {
+  "kind": "sidon",
+  "n": 250,
+  "law": 16,
+  "true": 19,
+  "size": 16
+ },
+ {
+  "kind": "sidon",
+  "n": 250,
+  "law": 16,
+  "true": 19,
+  "size": 16
+ },
+ {
+  "kind": "sidon",
+  "n": 250,
+  "law": 16,
+  "true": 19,
+  "size": 16
+ },
+ {
+  "kind": "sidon",
+  "n": 250,
+  "law": 16,
+  "true": 19,
+  "size": 16
+ },
+ {
+  "kind": "sidon",
+  "n": 250,
+  "law": 16,
+  "true": 19,
+  "size": 16
+ },
+ {
+  "kind": "sidon",
+  "n": 250,
+  "law": 16,
+  "true": 19,
+  "size": 16
+ },
+ {
+  "kind": "sidon",
+  "n": 250,
+  "law": 16,
+  "true": 19,
+  "size": 16
+ },
+ {
+  "kind": "sidon",
+  "n": 250,
+  "law": 16,
+  "true": 19,
+  "size": 16
+ },
+ {
+  "kind": "sidon",
+  "n": 250,
+  "law": 16,
+  "true": 19,
+  "size": 16
+ },
+ {
+  "kind": "sidon",
+  "n": 250,
+  "law": 16,
+  "true": 19,
+  "size": 17
+ },
+ {
+  "kind": "sidon",
+  "n": 250,
+  "law": 16,
+  "true": 19,
+  "size": 16
+ },
+ {
+  "kind": "sidon",
+  "n": 250,
+  "law": 16,
+  "true": 19,
+  "size": 16
+ },
+ {
+  "kind": "sidon",
+  "n": 340,
+  "law": 18,
+  "true": 21,
+  "size": 18
+ },
+ {
+  "kind": "sidon",
+  "n": 340,
+  "law": 18,
+  "true": 21,
+  "size": 18
+ },
+ {
+  "kind": "sidon",
+  "n": 340,
+  "law": 18,
+  "true": 21,
+  "size": 18
+ },
+ {
+  "kind": "sidon",
+  "n": 340,
+  "law": 18,
+  "true": 21,
+  "size": 18
+ },
+ {
+  "kind": "sidon",
+  "n": 340,
+  "law": 18,
+  "true": 21,
+  "size": 18
+ },
+ {
+  "kind": "sidon",
+  "n": 340,
+  "law": 18,
+  "true": 21,
+  "size": 18
+ },
+ {
+  "kind": "sidon",
+  "n": 340,
+  "law": 18,
+  "true": 21,
+  "size": 18
+ },
+ {
+  "kind": "sidon",
+  "n": 340,
+  "law": 18,
+  "true": 21,
+  "size": 18
+ },
+ {
+  "kind": "sidon",
+  "n": 340,
+  "law": 18,
+  "true": 21,
+  "size": 18
+ },
+ {
+  "kind": "sidon",
+  "n": 340,
+  "law": 18,
+  "true": 21,
+  "size": 18
+ },
+ {
+  "kind": "sidon",
+  "n": 340,
+  "law": 18,
+  "true": 21,
+  "size": 18
+ },
+ {
+  "kind": "sidon",
+  "n": 340,
+  "law": 18,
+  "true": 21,
+  "size": 18
+ },
+ {
+  "kind": "sidon",
+  "n": 340,
+  "law": 18,
+  "true": 21,
+  "size": 18
+ },
+ {
+  "kind": "sidon",
+  "n": 340,
+  "law": 18,
+  "true": 21,
+  "size": 18
+ },
+ {
+  "kind": "sidon",
+  "n": 340,
+  "law": 18,
+  "true": 21,
+  "size": 19
+ },
+ {
+  "kind": "sidon",
+  "n": 430,
+  "law": 20,
+  "true": 24,
+  "size": 20
+ },
+ {
+  "kind": "sidon",
+  "n": 430,
+  "law": 20,
+  "true": 24,
+  "size": 20
+ },
+ {
+  "kind": "sidon",
+  "n": 430,
+  "law": 20,
+  "true": 24,
+  "size": 20
+ },
+ {
+  "kind": "sidon",
+  "n": 430,
+  "law": 20,
+  "true": 24,
+  "size": 20
+ },
+ {
+  "kind": "sidon",
+  "n": 430,
+  "law": 20,
+  "true": 24,
+  "size": 20
+ },
+ {
+  "kind": "sidon",
+  "n": 430,
+  "law": 20,
+  "true": 24,
+  "size": 20
+ },
+ {
+  "kind": "sidon",
+  "n": 430,
+  "law": 20,
+  "true": 24,
+  "size": 20
+ },
+ {
+  "kind": "sidon",
+  "n": 430,
+  "law": 20,
+  "true": 24,
+  "size": 20
+ },
+ {
+  "kind": "sidon",
+  "n": 430,
+  "law": 20,
+  "true": 24,
+  "size": 20
+ },
+ {
+  "kind": "sidon",
+  "n": 430,
+  "law": 20,
+  "true": 24,
+  "size": 20
+ },
+ {
+  "kind": "sidon",
+  "n": 430,
+  "law": 20,
+  "true": 24,
+  "size": 20
+ },
+ {
+  "kind": "sidon",
+  "n": 430,
+  "law": 20,
+  "true": 24,
+  "size": 20
+ },
+ {
+  "kind": "sidon",
+  "n": 430,
+  "law": 20,
+  "true": 24,
+  "size": 20
+ },
+ {
+  "kind": "sidon",
+  "n": 430,
+  "law": 20,
+  "true": 24,
+  "size": 20
+ },
+ {
+  "kind": "sidon",
+  "n": 430,
+  "law": 20,
+  "true": 24,
+  "size": 20
+ },
+ {
+  "kind": "sidon",
+  "n": 500,
+  "law": 23,
+  "true": 26,
+  "size": 21
+ },
+ {
+  "kind": "sidon",
+  "n": 500,
+  "law": 23,
+  "true": 26,
+  "size": 21
+ },
+ {
+  "kind": "sidon",
+  "n": 500,
+  "law": 23,
+  "true": 26,
+  "size": 21
+ },
+ {
+  "kind": "sidon",
+  "n": 500,
+  "law": 23,
+  "true": 26,
+  "size": 21
+ },
+ {
+  "kind": "sidon",
+  "n": 500,
+  "law": 23,
+  "true": 26,
+  "size": 21
+ },
+ {
+  "kind": "sidon",
+  "n": 500,
+  "law": 23,
+  "true": 26,
+  "size": 21
+ },
+ {
+  "kind": "sidon",
+  "n": 500,
+  "law": 23,
+  "true": 26,
+  "size": 21
+ },
+ {
+  "kind": "sidon",
+  "n": 500,
+  "law": 23,
+  "true": 26,
+  "size": 21
+ },
+ {
+  "kind": "sidon",
+  "n": 500,
+  "law": 23,
+  "true": 26,
+  "size": 21
+ },
+ {
+  "kind": "sidon",
+  "n": 500,
+  "law": 23,
+  "true": 26,
+  "size": 21
+ },
+ {
+  "kind": "sidon",
+  "n": 500,
+  "law": 23,
+  "true": 26,
+  "size": 21
+ },
+ {
+  "kind": "sidon",
+  "n": 500,
+  "law": 23,
+  "true": 26,
+  "size": 21
+ },
+ {
+  "kind": "sidon",
+  "n": 500,
+  "law": 23,
+  "true": 26,
+  "size": 21
+ },
+ {
+  "kind": "sidon",
+  "n": 500,
+  "law": 23,
+  "true": 26,
+  "size": 21
+ },
+ {
+  "kind": "sidon",
+  "n": 500,
+  "law": 23,
+  "true": 26,
+  "size": 21
+ },
+ {
+  "kind": "sidon",
+  "n": 585,
+  "law": 24,
+  "true": 27,
+  "size": 22
+ },
+ {
+  "kind": "sidon",
+  "n": 585,
+  "law": 24,
+  "true": 27,
+  "size": 22
+ },
+ {
+  "kind": "sidon",
+  "n": 585,
+  "law": 24,
+  "true": 27,
+  "size": 22
+ },
+ {
+  "kind": "sidon",
+  "n": 585,
+  "law": 24,
+  "true": 27,
+  "size": 22
+ },
+ {
+  "kind": "sidon",
+  "n": 585,
+  "law": 24,
+  "true": 27,
+  "size": 22
+ },
+ {
+  "kind": "sidon",
+  "n": 585,
+  "law": 24,
+  "true": 27,
+  "size": 23
+ },
+ {
+  "kind": "sidon",
+  "n": 585,
+  "law": 24,
+  "true": 27,
+  "size": 22
+ },
+ {
+  "kind": "sidon",
+  "n": 585,
+  "law": 24,
+  "true": 27,
+  "size": 22
+ },
+ {
+  "kind": "sidon",
+  "n": 585,
+  "law": 24,
+  "true": 27,
+  "size": 22
+ },
+ {
+  "kind": "sidon",
+  "n": 585,
+  "law": 24,
+  "true": 27,
+  "size": 22
+ },
+ {
+  "kind": "sidon",
+  "n": 585,
+  "law": 24,
+  "true": 27,
+  "size": 22
+ },
+ {
+  "kind": "sidon",
+  "n": 585,
+  "law": 24,
+  "true": 27,
+  "size": 23
+ },
+ {
+  "kind": "sidon",
+  "n": 585,
+  "law": 24,
+  "true": 27,
+  "size": 22
+ },
+ {
+  "kind": "sidon",
+  "n": 585,
+  "law": 24,
+  "true": 27,
+  "size": 22
+ },
+ {
+  "kind": "sidon",
+  "n": 585,
+  "law": 24,
+  "true": 27,
+  "size": 22
+ }
+]
