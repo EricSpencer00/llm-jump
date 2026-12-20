@@ -17,7 +17,9 @@ HELPER = os.path.expanduser("~/.local/bin/inference_auth_token.py")
 def token(hf):
     if hf:
         return open(os.path.expanduser("~/.cache/huggingface/token")).read().strip()
-    return subprocess.run([sys.executable, HELPER, "get_access_token"], capture_output=True, text=True, check=True).stdout.strip()
+    sh = os.path.expanduser("~/.venvs/alcf-inference/get_token.sh")
+    cmd = [sh] if os.path.exists(sh) else [sys.executable, HELPER, "get_access_token"]
+    return subprocess.run(cmd, capture_output=True, text=True, check=True).stdout.strip()
 
 
 def ask(a, tok, chat, temp):
