@@ -1,0 +1,43 @@
+shake {
+ "leaked": {
+  "which_rank": 8.5,
+  "which_p": 0.303,
+  "stood_rank": 6.8,
+  "chance": 9.5,
+  "auc": 0.225,
+  "whether_p": 0.9782896841720371
+ },
+ "clean": {
+  "which_rank": 7.0,
+  "which_p": 0.15305,
+  "stood_rank": 7.5,
+  "chance": 9.0,
+  "auc": 0.4142857142857143,
+  "whether_p": 0.7319004524886877
+ },
+ "control_gate": false,
+ "clean_pass": false,
+ "locates": false
+}
+relief {
+ "leaked": {
+  "which_rank": 12.875,
+  "which_p": 0.96945,
+  "stood_rank": 10.7,
+  "chance": 9.5,
+  "auc": 0.425,
+  "whether_p": 0.7136980666392431
+ },
+ "clean": {
+  "which_rank": 11.571428571428571,
+  "which_p": 0.92265,
+  "stood_rank": 9.6,
+  "chance": 9.0,
+  "auc": 0.42857142857142855,
+  "whether_p": 0.6995577951460304
+ },
+ "control_gate": false,
+ "clean_pass": false,
+ "locates": false
+}
+doubt log-probabilities locate what falls: False

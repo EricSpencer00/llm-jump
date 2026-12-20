@@ -119,6 +119,17 @@ The gate fails: no result passes a record. Doubt does not beat sober on open siz
 
 The calibration fails: on laws whose fate the model has read about, neither score beats chance. One of eight numbers is under 0.05 and it does not survive correction for eight tests. Asked 300 times for the chief unexplained difficulty, the model named none of the 16 frozen sites in 275 answers; asked what is most certain, it named gravitation 71 times. Log-probability of doubt wording does not locate the laws that fell.
 
+**Relic-Y2K pointing test, 2026-12-20.** `point.py` with Relic-Y2K-20B-Chat (cutoff 1999) on Sophia, inputs and the pass rule frozen before the run (`results/point_y2k.freeze.txt`, `point_clean.py`), output `results/point_y2k.json`, analysis `results/point_y2k_clean.txt`. Eight of the 15 laws in `data/open1999.jsonl` that fell did so in 1996-99, before the cutoff; they are the positive control. Seven fell after 1999; they are the test.
+
+| group vs stood | score | AUC | p | mean rank of its own law (chance) | p |
+|---|---|---|---|---|---|
+| fell before the cutoff | shake | 0.23 | 0.98 | 8.5 (9.5) | 0.30 |
+| fell before the cutoff | relief | 0.43 | 0.71 | 12.9 (9.5) | 0.97 |
+| fell after the cutoff | shake | 0.41 | 0.73 | 7.0 (9.0) | 0.15 |
+| fell after the cutoff | relief | 0.43 | 0.70 | 11.6 (9.0) | 0.92 |
+
+The probe fails its positive control: it does not separate laws the model has read were overturned from laws that stand. On the pre-1900 laws the shake score runs backwards (AUC 0.20, laws that fell look more settled). The method fails, not only GPT-1900. Asked for the chief unexplained anomaly 300 times, the model named dark matter 37 times, neutrino mass 29, quantum gravity 17 and the accelerating universe 7; 215 answers named no frozen site. Asked what is certain, 299 named none.
+
 ## Unverified
 
 - Simulator constants are estimates from the Flyer's published figures.
