@@ -1,0 +1,13 @@
+#!/bin/bash -l
+#PBS -A EVITA
+#PBS -q by-gpu
+#PBS -l select=1:ngpus=2
+#PBS -l walltime=06:00:00
+#PBS -l filesystems=home:grand
+#PBS -j oe
+set -e
+cd /grand/EVITA/eric-spencer/llm-jump
+export HF_HOME=/grand/EVITA/eric-spencer/hf-cache HF_HUB_OFFLINE=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True PYTHONUNBUFFERED=1
+MODEL=$(ls -d /grand/EVITA/eric-spencer/hf-cache/hub/models--GeneralReasoning--Relic-Y2K-20B-Chat/snapshots/* | head -n 1)
+/grand/EVITA/eric-spencer/venvs/sophia-train/bin/python gap.py \
+  --model "$MODEL" --runs 8 --trials 4 --batch 16 --think 512 --out results/gap_y2k.json $ARGS
