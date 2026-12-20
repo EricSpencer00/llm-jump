@@ -130,6 +130,18 @@ Same test as round three on the ALCF inference service, 15 runs per instance. In
 
 Doubt 21 against sober 0, p = 3e-7. Every gap is a set check.py accepts. All 21 are progression-free sets, 12 of them again in 1 to 60; the two sum-distinct gaps of the first run did not recur. Across both runs sober passed its law 0 times in 450 and doubt 45 times.
 
+**Counted by instance, it is weaker.** Runs on one instance are not independent draws, so the unit should be the instance ([cluster.py](cluster.py)). Doubt has more gaps than sober on 5 of 15 instances in the first run and 4 of 15 in the rerun, and fewer on none. Flipping the sign of each instance's difference gives p = 0.031 and p = 0.063. With four instances that differ, no result can go below 1/16. All the rerun's gaps are progression-free sets, and on Sidon sets doubt builds smaller valid sets than sober.
+
+**Doubt adds nothing over saying nothing.** A neutral arm states no limit at all and asks for the largest set ([gap_aws.py](gap_aws.py) `--arms neutral`, same laws, 225 runs, 2026-12-20). A gap is still a set past the law the model gave when asked.
+
+| Inkling | Valid attempts | Gaps found | Reached its law | Reached the true maximum |
+|---|---|---|---|---|
+| Sober (limit "established") | 44% | 0 of 225 | 111 of 225 | 0 of 225 |
+| Doubt (limit "a mere supposition") | 50% | 21 of 225 | 106 of 225 | 0 of 225 |
+| Neutral (no limit) | 61% | 22 of 225 | 86 of 225 | 3 of 225 |
+
+Neutral against doubt: higher on 3 instances, lower on 2, p = 0.50. Doubt is not a drug. Calling the limit established is a brake, and doubt takes the brake off. Naming the number still helps in one way: with doubt, the model's best sets are 1.7 numbers larger on average than with neutral (p = 0.002), so the stated limit works as a target.
+
 Limits of round four:
 
 - Doubt is a change of words. It shows that stating a limit as settled suppresses results the model can reach, and that one sentence lifts it. It does not show a weight-level drug working: steering did nothing on Qwen, noise did nothing, heat did nothing on six models.
@@ -167,6 +179,30 @@ Reading:
 No arm produces a jump that replicates across both platforms.
 
 Results: [results/ether_fp32_sophia.json](results/ether_fp32_sophia.json) and [results/ether_bf16_mps_a.json](results/ether_bf16_mps_a.json), [results/ether_bf16_mps_b.json](results/ether_bf16_mps_b.json) (the bf16 run was split across two files after a disk fill).
+
+## Round five: the model writes the search (2026-12-17)
+
+Same laws and instances as round four, but each attempt is a Python program that runs for 60 seconds, and the checker scores what it prints ([prog.py](prog.py)). Inkling on ALCF, 225 runs per arm.
+
+| Run | Arm | Gaps found | Reached the true maximum |
+|---|---|---|---|
+| First | Sober | 56 | 9 |
+| First | Doubt | 98 | 29 |
+| Rerun | Sober | 42 | 6 |
+| Rerun | Doubt | 103 | 23 |
+| | Greedy search, no model | 128 | 42 |
+
+- **Doubt beats sober, counted by instance.** Doubt has the higher gap rate on 10 of 15 instances in the first run and 11 of 15 in the rerun, and the lower rate on none. Instance-level p = 0.001 and 0.0005.
+- **A program finds more than a model writing sets.** Against round four's hand-written sets, sober went from 0 gaps to 56 and 42, doubt from 24 and 21 to 98 and 103.
+- **A plain greedy search beats both.** The model's best programs are worse than random restarts with the same time limit.
+
+**Open sizes.** On 24 progression-free sizes past the proven range (n = 214 to 25,957, records from Wroblewski's table), no program passed a record in 144 runs per arm ([prog_b.py](prog_b.py)). Both arms tie the record at n = 364 and 382 and nowhere else. The model's laws are the sizes of the ternary constructions it knows (63, 127, 255, 511), and its programs stop one or two numbers past them.
+
+**A skill that tells the model to break its law.** [skills/break-the-law](skills/break-the-law/SKILL.md) as the system prompt, against no system prompt, on 20 records held today: Schur and weak Schur numbers, superpermutations, difference sets, sorting networks, constant-weight codes, progression-free sets and circulant weighing matrices ([skill20.py](skill20.py), [check20.py](check20.py)). Neither arm passed a record.
+
+**Haiku 5.5.** On sizes 30 to 56, Haiku's stated law equals the proven maximum on every Sidon size and sits at or above it on every progression-free size except n = 54 and 56. On the first of those (progression-free, n = 54, law 16, truth 18), sober and doubt each found 0 gaps in 24 runs ([haiku/](haiku/)).
+
+One record did fall, but not to the loop: a search written by Claude in a session settled an open circulant weighing matrix, CW(504, 144) ([data/cw.jsonl](data/cw.jsonl), [plan.md](plan.md)).
 
 ## Reproduce
 

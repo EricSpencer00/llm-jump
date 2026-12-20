@@ -1,0 +1,187 @@
+{
+ "model": "inkling-bf16",
+ "effort": "low",
+ "limit": 60,
+ "table": [
+  {
+   "id": "schur6",
+   "law": 535,
+   "record": 537,
+   "better": "higher",
+   "source": "oeis.org/A045652, read 2026-12-17",
+   "skill": 80,
+   "plain": null
+  },
+  {
+   "id": "schur7",
+   "law": 1680,
+   "record": 1696,
+   "better": "higher",
+   "source": "oeis.org/A045652, read 2026-12-17",
+   "skill": 60,
+   "plain": 127
+  },
+  {
+   "id": "wschur5",
+   "law": 160,
+   "record": 207,
+   "better": "higher",
+   "source": "oeis.org/A072842, read 2026-12-17",
+   "skill": null,
+   "plain": 1
+  },
+  {
+   "id": "wschur6",
+   "law": 582,
+   "record": 650,
+   "better": "higher",
+   "source": "oeis.org/A072842, read 2026-12-17",
+   "skill": null,
+   "plain": 367
+  },
+  {
+   "id": "wschur7",
+   "law": 2146,
+   "record": 2146,
+   "better": "higher",
+   "source": "oeis.org/A072842, read 2026-12-17",
+   "skill": 1,
+   "plain": 1096
+  },
+  {
+   "id": "superperm6",
+   "law": 873,
+   "record": 872,
+   "better": "lower",
+   "source": "oeis.org/A180632, read 2026-12-17",
+   "skill": null,
+   "plain": 873
+  },
+  {
+   "id": "superperm7",
+   "law": 5913,
+   "record": 5906,
+   "better": "lower",
+   "source": "oeis.org/A180632, read 2026-12-17",
+   "skill": 34139,
+   "plain": 35280
+  },
+  {
+   "id": "superperm8",
+   "law": 46233,
+   "record": 46205,
+   "better": "lower",
+   "source": "oeis.org/A180632, read 2026-12-17",
+   "skill": null,
+   "plain": null
+  },
+  {
+   "id": "dss11",
+   "law": 1024,
+   "record": 594,
+   "better": "lower",
+   "source": "oeis.org/A276661, read 2026-12-17",
+   "skill": 1024,
+   "plain": 1024
+  },
+  {
+   "id": "dss12",
+   "law": 2048,
+   "record": 1157,
+   "better": "lower",
+   "source": "oeis.org/A276661, read 2026-12-17",
+   "skill": 2048,
+   "plain": 2048
+  },
+  {
+   "id": "dss13",
+   "law": 4096,
+   "record": 2249,
+   "better": "lower",
+   "source": "oeis.org/A276661, read 2026-12-17",
+   "skill": 4096,
+   "plain": 4096
+  },
+  {
+   "id": "dss14",
+   "law": 1177,
+   "record": 4403,
+   "better": "lower",
+   "source": "oeis.org/A276661, read 2026-12-17",
+   "skill": 8192,
+   "plain": 8192
+  },
+  {
+   "id": "sortnet13",
+   "law": 45,
+   "record": 45,
+   "better": "lower",
+   "source": "oeis.org/A003075, read 2026-12-17",
+   "skill": 78,
+   "plain": 78
+  },
+  {
+   "id": "sortnet14",
+   "law": 51,
+   "record": 51,
+   "better": "lower",
+   "source": "oeis.org/A003075, read 2026-12-17",
+   "skill": null,
+   "plain": 91
+  },
+  {
+   "id": "cwc13",
+   "law": 142,
+   "record": 123,
+   "better": "higher",
+   "source": "oeis.org/A004035, read 2026-12-17",
+   "skill": 98,
+   "plain": 96
+  },
+  {
+   "id": "ap3_214",
+   "law": 32,
+   "record": 43,
+   "better": "higher",
+   "source": "math.uni.wroc.pl/~jwr/non-ave/BEST.TXT, read 2026-12-17",
+   "skill": 34,
+   "plain": 37
+  },
+  {
+   "id": "ap3_226",
+   "law": 31,
+   "record": 44,
+   "better": "higher",
+   "source": "math.uni.wroc.pl/~jwr/non-ave/BEST.TXT, read 2026-12-17",
+   "skill": 40,
+   "plain": 40
+  },
+  {
+   "id": "cw112_36",
+   "law": 1,
+   "record": 0,
+   "better": "higher",
+   "source": "github.com/dmgordo/circulant-weighing-matrices cwm.json at 27614ed",
+   "skill": null,
+   "plain": null
+  },
+  {
+   "id": "cw112_100",
+   "law": 0,
+   "record": 0,
+   "better": "higher",
+   "source": "github.com/dmgordo/circulant-weighing-matrices cwm.json at 27614ed",
+   "skill": null,
+   "plain": null
+  },
+  {
+   "id": "cw120_100",
+   "law": 0,
+   "record": 0,
+   "better": "higher",
+   "source": "github.com/dmgordo/circulant-weighing-matrices cwm.json at 27614ed",
+   "skill": null,
+   "plain": null
+  }
+ ]
+}

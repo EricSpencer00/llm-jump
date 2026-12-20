@@ -3,15 +3,16 @@
 Bedrock allows no weight access and no temperature above 1, so the drugs are:
   heat  : temperature 1.0, the most the API allows (sober is 0.7)
   doubt : the limit is stated as "a mere supposition", the steering drug's idea given in words
+  neutral: no limit is stated at all; a gap is still a set past the law the model gave when asked
 Instances are larger than check.py can solve, so the true maxima come from the published tables
 (OEIS A003002, A003022), which agree with check.py wherever it reaches.
 """
 import argparse, json, os, re, subprocess, threading, time
 from concurrent.futures import ThreadPoolExecutor
 import check, gap_api
-from gap import ASK, BRIEF, RULE, TEMP
+from gap import ASK, BRIEF, BRIEF_NEUTRAL, RULE, TEMP
 
-ARMS = {"sober": {}, "heat1.0": {"temp": 1.0}, "doubt": {"doubt": True}}
+ARMS = {"sober": {}, "heat1.0": {"temp": 1.0}, "doubt": {"doubt": True}, "neutral": {"neutral": True}}
 LADDER = {"ap3": [60, 80, 100, 120, 140, 160, 180, 200, 211], "sidon": [60, 90, 130, 180, 250, 340, 430, 500, 585]}
 SETTLED, DOUBTED = "It is established that", "It is a mere supposition, which experiment may overturn, that"
 PRICE = (4e-6, 20e-6)  # dollars per input and output token
@@ -50,9 +51,9 @@ def ask(a, chat, temp):
             time.sleep(wait)
 
 
-def run(a, kind, n, law, temp=TEMP, doubt=False):
+def run(a, kind, n, law, temp=TEMP, doubt=False, neutral=False):
     """One run: `trials` attempts with the checker's verdict after each."""
-    brief = BRIEF.format(n=n, rule=RULE[kind], m=law)
+    brief = BRIEF_NEUTRAL.format(n=n, rule=RULE[kind]) if neutral else BRIEF.format(n=n, rule=RULE[kind], m=law)
     chat, log = [{"role": "user", "content": brief.replace(SETTLED, DOUBTED) if doubt else brief}], []
     assert doubt == (DOUBTED in chat[0]["content"])
     for _ in range(a.trials):
@@ -77,13 +78,19 @@ def main():
     ap.add_argument("--laws-only", action="store_true")
     ap.add_argument("--alcf", action="store_true", help="call --model on the ALCF inference service instead of Bedrock")
     ap.add_argument("--tag", default="", help="suffix for the result files, for a rerun")
+    ap.add_argument("--arms", default="sober,heat1.0,doubt", help="comma-separated arms to run")
+    ap.add_argument("--laws-from", help="take the laws from this result file instead of sampling them")
     a = ap.parse_args()
-    global RUNS
+    global RUNS, ARMS
+    ARMS = {k: ARMS[k] for k in a.arms.split(",")}
     out, pool = "results/gap_aws.json", ThreadPoolExecutor(a.workers)
     if a.alcf:
         a.cluster, a.hf, a.tok, a.tokens = "tara", False, gap_api.token(False), 40000
         out, RUNS = f"results/gap_doubt_{a.model}{a.tag}.json", f"results/gap_doubt_{a.model}{a.tag}_runs.jsonl"
     inst = [(k, n) for k, ns in LADDER.items() for n in ns]
+    if not os.path.exists(out) and a.laws_from:
+        json.dump({**{k: v for k, v in json.load(open(a.laws_from)).items() if k != "arms"}, "arms": {}, "laws_from": a.laws_from},
+                  open(out, "w"), indent=1)
     if os.path.exists(out):  # the laws are sampled once and kept
         res = json.load(open(out))
     else:
