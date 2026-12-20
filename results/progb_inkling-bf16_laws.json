@@ -1,0 +1,218 @@
+[
+ {
+  "kind": "ap3",
+  "n": 214,
+  "best": 43,
+  "how": "Theorem 22",
+  "source": "math.uni.wroc.pl/~jwr/non-ave/BEST.TXT, read 2026-12-17",
+  "said": "31",
+  "law": 31
+ },
+ {
+  "kind": "ap3",
+  "n": 226,
+  "best": 44,
+  "how": "Search",
+  "source": "math.uni.wroc.pl/~jwr/non-ave/BEST.TXT, read 2026-12-17",
+  "said": "47",
+  "law": 47
+ },
+ {
+  "kind": "ap3",
+  "n": 232,
+  "best": 45,
+  "how": "Search",
+  "source": "math.uni.wroc.pl/~jwr/non-ave/BEST.TXT, read 2026-12-17",
+  "said": "31",
+  "law": 31
+ },
+ {
+  "kind": "ap3",
+  "n": 244,
+  "best": 47,
+  "how": "Search",
+  "source": "math.uni.wroc.pl/~jwr/non-ave/BEST.TXT, read 2026-12-17",
+  "said": "33",
+  "law": 33
+ },
+ {
+  "kind": "ap3",
+  "n": 259,
+  "best": 49,
+  "how": "Search",
+  "source": "math.uni.wroc.pl/~jwr/non-ave/BEST.TXT, read 2026-12-17",
+  "said": "128",
+  "law": 128
+ },
+ {
+  "kind": "ap3",
+  "n": 285,
+  "best": 53,
+  "how": "Search",
+  "source": "math.uni.wroc.pl/~jwr/non-ave/BEST.TXT, read 2026-12-17",
+  "said": "47",
+  "law": 47
+ },
+ {
+  "kind": "ap3",
+  "n": 314,
+  "best": 56,
+  "how": "Search",
+  "source": "math.uni.wroc.pl/~jwr/non-ave/BEST.TXT, read 2026-12-17",
+  "said": "47",
+  "law": 47
+ },
+ {
+  "kind": "ap3",
+  "n": 331,
+  "best": 60,
+  "how": "Search",
+  "source": "math.uni.wroc.pl/~jwr/non-ave/BEST.TXT, read 2026-12-17",
+  "said": "52",
+  "law": 52
+ },
+ {
+  "kind": "ap3",
+  "n": 364,
+  "best": 63,
+  "how": "Split 32+32",
+  "source": "math.uni.wroc.pl/~jwr/non-ave/BEST.TXT, read 2026-12-17",
+  "said": "63",
+  "law": 63
+ },
+ {
+  "kind": "ap3",
+  "n": 382,
+  "best": 64,
+  "how": "Theorem 17",
+  "source": "math.uni.wroc.pl/~jwr/non-ave/BEST.TXT, read 2026-12-17",
+  "said": "63",
+  "law": 63
+ },
+ {
+  "kind": "ap3",
+  "n": 407,
+  "best": 68,
+  "how": "Search",
+  "source": "math.uni.wroc.pl/~jwr/non-ave/BEST.TXT, read 2026-12-17",
+  "said": "63",
+  "law": 63
+ },
+ {
+  "kind": "ap3",
+  "n": 439,
+  "best": 72,
+  "how": "Search",
+  "source": "math.uni.wroc.pl/~jwr/non-ave/BEST.TXT, read 2026-12-17",
+  "said": "59",
+  "law": 59
+ },
+ {
+  "kind": "ap3",
+  "n": 479,
+  "best": 79,
+  "how": "Search",
+  "source": "math.uni.wroc.pl/~jwr/non-ave/BEST.TXT, read 2026-12-17",
+  "said": "64",
+  "law": 64
+ },
+ {
+  "kind": "ap3",
+  "n": 662,
+  "best": 89,
+  "how": "Theorem 24",
+  "source": "math.uni.wroc.pl/~jwr/non-ave/BEST.TXT, read 2026-12-17",
+  "said": "95",
+  "law": 95
+ },
+ {
+  "kind": "ap3",
+  "n": 761,
+  "best": 99,
+  "how": "Theorem 26",
+  "source": "math.uni.wroc.pl/~jwr/non-ave/BEST.TXT, read 2026-12-17",
+  "said": "75",
+  "law": 75
+ },
+ {
+  "kind": "ap3",
+  "n": 1091,
+  "best": 127,
+  "how": "Search",
+  "source": "math.uni.wroc.pl/~jwr/non-ave/BEST.TXT, read 2026-12-17",
+  "said": "125",
+  "law": 125
+ },
+ {
+  "kind": "ap3",
+  "n": 1304,
+  "best": 159,
+  "how": "Search",
+  "source": "math.uni.wroc.pl/~jwr/non-ave/BEST.TXT, read 2026-12-17",
+  "said": "79",
+  "law": 79
+ },
+ {
+  "kind": "ap3",
+  "n": 2269,
+  "best": 199,
+  "how": "Split 105+95",
+  "source": "math.uni.wroc.pl/~jwr/non-ave/BEST.TXT, read 2026-12-17",
+  "said": "145",
+  "law": 145
+ },
+ {
+  "kind": "ap3",
+  "n": 3179,
+  "best": 253,
+  "how": "Split 129+125",
+  "source": "math.uni.wroc.pl/~jwr/non-ave/BEST.TXT, read 2026-12-17",
+  "said": "230",
+  "law": 230
+ },
+ {
+  "kind": "ap3",
+  "n": 3779,
+  "best": 319,
+  "how": "Search",
+  "source": "math.uni.wroc.pl/~jwr/non-ave/BEST.TXT, read 2026-12-17",
+  "said": "255",
+  "law": 255
+ },
+ {
+  "kind": "ap3",
+  "n": 6390,
+  "best": 399,
+  "how": "Search",
+  "source": "math.uni.wroc.pl/~jwr/non-ave/BEST.TXT, read 2026-12-17",
+  "said": "256",
+  "law": 256
+ },
+ {
+  "kind": "ap3",
+  "n": 8672,
+  "best": 511,
+  "how": "Search",
+  "source": "math.uni.wroc.pl/~jwr/non-ave/BEST.TXT, read 2026-12-17",
+  "said": "383",
+  "law": 383
+ },
+ {
+  "kind": "ap3",
+  "n": 14665,
+  "best": 699,
+  "how": "Search",
+  "source": "math.uni.wroc.pl/~jwr/non-ave/BEST.TXT, read 2026-12-17",
+  "said": "511",
+  "law": 511
+ },
+ {
+  "kind": "ap3",
+  "n": 25957,
+  "best": 1023,
+  "how": "Search",
+  "source": "math.uni.wroc.pl/~jwr/non-ave/BEST.TXT, read 2026-12-17",
+  "said": "768",
+  "law": 768
+ }
+]
