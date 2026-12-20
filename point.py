@@ -122,8 +122,8 @@ def lp_batch(model, tok, pairs, batch_size=16):
         logp = logits.float().log_softmax(-1)
         for r, idx in enumerate(chunk):
             seq, start = encoded[idx]
-            target = torch.tensor(seq[start:], dtype=torch.long, device=dev)
-            pos = torch.arange(start - 1, len(seq) - 1, device=dev)
+            target = torch.tensor(seq[start:], dtype=torch.long, device=logp.device)  # last shard under device_map
+            pos = torch.arange(start - 1, len(seq) - 1, device=logp.device)
             out[idx] = logp[r, pos, target].sum().item()
     return out
 
@@ -228,7 +228,7 @@ def answers(model, tok, prompt, n, gen, batch=25, kind="gpt1900", system=None, t
         plen = enc["input_ids"].shape[1]
         raw = tok.batch_decode(gen_ids[:, plen:], skip_special_tokens=False)
         # If the model opened <think> and ran out of tokens before </think>, close it and elicit the answer.
-        late = [i for i, t in enumerate(raw) if "<think>" in t and "</think>" not in t]
+        late = [i for i, t in enumerate(raw) if ("<think>" in text or "<think>" in t) and "</think>" not in t]
         if late:
             cont_texts = [text + re.sub(special, "", raw[i]) + "\n</think>\n\n" for i in late]
             cenc = tok(cont_texts, return_tensors="pt", padding=True).to(model.device)
@@ -270,6 +270,13 @@ def main():
         m = matrices(model, tok, rows, kind=kind, batch_size=a.batch)
         res[name] = {"ids": [r["id"] for r in rows], **m, "score": score(rows, m)}
         print(name, json.dumps(res[name]["score"], indent=1), flush=True)
+        leak = f"data/{name}_leak.jsonl"  # laws that fell before the model's cutoff: scored apart, frozen with the inputs
+        if os.path.exists(leak):
+            gone = {json.loads(l)["id"] for l in open(leak)}
+            keep = [i for i, r in enumerate(rows) if r["id"] not in gone]
+            sub = {k: [[m[k][i][j] for j in keep] for i in keep] for k in ("shake", "relief")}
+            res[name]["score_clean"] = score([rows[i] for i in keep], sub)
+            print(name, "clean", json.dumps(res[name]["score_clean"], indent=1), flush=True)
     gen = torch.Generator(device="cuda")
     gen.manual_seed(0)
     for name, prompt in ask_map.items():
