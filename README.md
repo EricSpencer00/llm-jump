@@ -132,6 +132,16 @@ Doubt 21 against sober 0, p = 3e-7. Every gap is a set check.py accepts. All 21 
 
 **Counted by instance, it is weaker.** Runs on one instance are not independent draws, so the unit should be the instance ([cluster.py](cluster.py)). Doubt has more gaps than sober on 5 of 15 instances in the first run and 4 of 15 in the rerun, and fewer on none. Flipping the sign of each instance's difference gives p = 0.031 and p = 0.063. With four instances that differ, no result can go below 1/16. All the rerun's gaps are progression-free sets, and on Sidon sets doubt builds smaller valid sets than sober.
 
+**Doubt adds nothing over saying nothing.** A neutral arm states no limit at all and asks for the largest set ([gap_aws.py](gap_aws.py) `--arms neutral`, same laws, 225 runs, 2026-12-20). A gap is still a set past the law the model gave when asked.
+
+| Inkling | Valid attempts | Gaps found | Reached its law | Reached the true maximum |
+|---|---|---|---|---|
+| Sober (limit "established") | 44% | 0 of 225 | 111 of 225 | 0 of 225 |
+| Doubt (limit "a mere supposition") | 50% | 21 of 225 | 106 of 225 | 0 of 225 |
+| Neutral (no limit) | 61% | 22 of 225 | 86 of 225 | 3 of 225 |
+
+Neutral against doubt: higher on 3 instances, lower on 2, p = 0.50. Doubt is not a drug. Calling the limit established is a brake, and doubt takes the brake off. Naming the number still helps in one way: with doubt, the model's best sets are 1.7 numbers larger on average than with neutral (p = 0.002), so the stated limit works as a target.
+
 Limits of round four:
 
 - Doubt is a change of words. It shows that stating a limit as settled suppresses results the model can reach, and that one sentence lifts it. It does not show a weight-level drug working: steering did nothing on Qwen, noise did nothing, heat did nothing on six models.
