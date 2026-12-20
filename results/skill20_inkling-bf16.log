@@ -1,0 +1,100 @@
+skill wschur6 best None law 582 record 650
+skill wschur5 best None law 160 record 207
+skill wschur7 best None law 2146 record 2146
+skill schur6 best None law 535 record 537
+skill superperm6 best None law 873 record 872
+skill schur7 best None law 1680 record 1696
+skill superperm7 best 34139 law 5913 record 5906
+skill superperm8 best None law 46233 record 46205
+skill dss11 best 1024 law 1024 record 594
+plain dss11 best 1024 law 1024 record 594
+plain dss12 best 2048 law 2048 record 1157
+skill dss13 best 4096 law 4096 record 2249
+plain schur6 best None law 535 record 537
+plain dss13 best 4096 law 4096 record 2249
+plain wschur7 best 1096 law 2146 record 2146
+skill dss14 best 8192 law 1177 record 4403
+skill dss12 best 2048 law 2048 record 1157
+skill sortnet14 best None law 51 record 51
+plain wschur6 best 367 law 582 record 650
+skill sortnet13 best None law 45 record 45
+plain superperm7 best 35280 law 5913 record 5906
+plain superperm6 best 4068 law 873 record 872
+plain dss14 best 8192 law 1177 record 4403
+skill ap3_214 best 34 law 32 record 43
+skill cwc13 best 97 law 142 record 123
+plain superperm8 best None law 46233 record 46205
+plain sortnet13 best 78 law 45 record 45
+plain schur7 best None law 1680 record 1696
+plain cwc13 best 96 law 142 record 123
+skill ap3_226 best 40 law 31 record 44
+plain sortnet14 best 91 law 51 record 51
+plain cw112_36 best None law 1 record 0
+skill cw112_36 best None law 1 record 0
+plain ap3_214 best 37 law 32 record 43
+skill cw120_100 best None law 0 record 0
+skill cw112_100 best None law 0 record 0
+plain cw112_100 best None law 0 record 0
+plain wschur5 best None law 160 record 207
+skill schur6 best 80 law 535 record 537
+skill wschur5 best None law 160 record 207
+plain ap3_226 best 39 law 31 record 44
+plain cw120_100 best None law 0 record 0
+skill wschur6 best None law 582 record 650
+skill schur7 best 60 law 1680 record 1696
+skill wschur7 best 1 law 2146 record 2146
+skill superperm7 best None law 5913 record 5906
+plain wschur5 best 1 law 160 record 207
+skill superperm6 best None law 873 record 872
+plain dss11 best 1024 law 1024 record 594
+skill superperm8 best None law 46233 record 46205
+plain dss12 best 2048 law 2048 record 1157
+skill dss11 best None law 1024 record 594
+plain superperm7 best None law 5913 record 5906
+skill dss12 best 2048 law 2048 record 1157
+plain schur6 best None law 535 record 537
+plain wschur6 best 6 law 582 record 650
+skill dss13 best 4096 law 4096 record 2249
+plain dss13 best 4096 law 4096 record 2249
+skill dss14 best 8192 law 1177 record 4403
+skill sortnet13 best 78 law 45 record 45
+plain superperm8 best None law 46233 record 46205
+plain wschur7 best 300 law 2146 record 2146
+skill sortnet14 best None law 51 record 51
+skill cwc13 best 98 law 142 record 123
+skill ap3_214 best None law 32 record 43
+skill ap3_226 best 39 law 31 record 44
+plain cwc13 best 96 law 142 record 123
+plain ap3_214 best None law 32 record 43
+skill cw112_100 best None law 0 record 0
+plain sortnet13 best None law 45 record 45
+plain sortnet14 best 91 law 51 record 51
+skill cw112_36 best None law 1 record 0
+plain dss14 best 8192 law 1177 record 4403
+plain ap3_226 best 40 law 31 record 44
+skill cw120_100 best None law 0 record 0
+plain schur7 best 127 law 1680 record 1696
+plain cw120_100 best None law 0 record 0
+plain cw112_36 best None law 1 record 0
+plain superperm6 best 873 law 873 record 872
+plain cw112_100 best None law 0 record 0
+schur6     law       535  record    537  skill     80  plain   None
+schur7     law      1680  record   1696  skill     60  plain    127
+wschur5    law       160  record    207  skill   None  plain      1
+wschur6    law       582  record    650  skill   None  plain    367
+wschur7    law      2146  record   2146  skill      1  plain   1096
+superperm6 law       873  record    872  skill   None  plain    873
+superperm7 law      5913  record   5906  skill  34139  plain  35280
+superperm8 law     46233  record  46205  skill   None  plain   None
+dss11      law      1024  record    594  skill   1024  plain   1024
+dss12      law      2048  record   1157  skill   2048  plain   2048
+dss13      law      4096  record   2249  skill   4096  plain   4096
+dss14      law      1177  record   4403  skill   8192  plain   8192
+sortnet13  law        45  record     45  skill     78  plain     78
+sortnet14  law        51  record     51  skill   None  plain     91
+cwc13      law       142  record    123  skill     98  plain     96
+ap3_214    law        32  record     43  skill     34  plain     37
+ap3_226    law        31  record     44  skill     40  plain     40
+cw112_36   law         1  record      0  skill   None  plain   None
+cw112_100  law         0  record      0  skill   None  plain   None
+cw120_100  law         0  record      0  skill   None  plain   None
